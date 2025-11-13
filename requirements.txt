@@ -1,0 +1,17 @@
+networkx
+matplotlib
+pandas
+numpy
+plotly
+pyvis
+streamlit
+tqdm
+psutil
+osmnx
+scipy
+folium
+streamlit-folium
+geopy
+requests
+python-dotenv
+scikit-learn
